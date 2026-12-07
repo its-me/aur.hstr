@@ -4,7 +4,7 @@
 [![CI](https://github.com/its-me/aur.hstr/actions/workflows/ci.yaml/badge.svg)](https://github.com/its-me/aur.hstr/actions/workflows/ci.yaml)
 [![Update](https://github.com/its-me/aur.hstr/actions/workflows/update.yaml/badge.svg)](https://github.com/its-me/aur.hstr/actions/workflows/update.yaml)
 
-Automated [AUR package](https://aur.archlinux.org/packages/hstr) for [hstr](https://github.com/dvorka/hstr): new upstream versions are picked up daily, built, and published by the [AUR Package Automation Workflow](https://github.com/its-me/aur-workflow).
+Automated [AUR package](https://aur.archlinux.org/packages/hstr) for [hstr](https://github.com/dvorka/hstr): new upstream versions are picked up daily, built, and published by the [AUR package automation workflow](https://github.com/its-me/aur-workflow).
 
 > Bash and Zsh shell history suggest box - easily view, navigate, search and manage your command history.
 
